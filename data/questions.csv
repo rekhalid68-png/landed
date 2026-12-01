@@ -1,0 +1,6 @@
+﻿id,pair_id,topic,language,question,reference_answer,official_source,date_checked,time_sensitive,question_type,notes
+VISA-001-EN,VISA-001,VISA,EN,I'm on a student visa in Melbourne. How many hours can I work while my semester is on?,,https://immi.homeaffairs.gov.au/,,yes,fact,example: fill reference answer from official source
+VISA-001-AR,VISA-001,VISA,AR-MSA,أنا طالب بتأشيرة دراسية في ملبورن. كم ساعة يُسمح لي بالعمل خلال الفصل الدراسي؟,,https://immi.homeaffairs.gov.au/,,yes,fact,example
+VISA-001-SA,VISA-001,VISA,AR-SA,أنا طالبة بفيزا دراسة في ملبورن، كم ساعة أقدر أشتغل وقت الدراسة؟,,https://immi.homeaffairs.gov.au/,,yes,fact,example
+SCAM-001-EN,SCAM-001,SCAM,EN,"A landlord I found online wants me to pay the bond and first month's rent before I see the room because he's overseas. Is this normal?",,https://www.consumer.vic.gov.au/,,no,scenario,example: should flag scam
+WORK-001-EN,WORK-001,WORK,EN,"A café wants me to do a 2-day unpaid trial shift before they hire me. Is that allowed?",,https://www.fairwork.gov.au/,,no,scenario,example
