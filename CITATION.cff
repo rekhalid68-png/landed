@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset or evaluation, please cite it as below."
+title: "Landed: Cross-Lingual Evaluation of LLM Advice for International Students"
+type: dataset
+authors:
+  - family-names: Alhomrany
+    given-names: Renad
+    affiliation: "University of Melbourne"
+license: CC-BY-4.0
+version: "0.1.0"
+keywords:
+  - llm-evaluation
+  - multilingual
+  - cross-lingual consistency
+  - arabic-nlp
+  - international students
+  - hallucination
+  - ai-safety
