@@ -5,9 +5,9 @@ Write every decision and its reason in `logs/`. The paper's Method section is bu
 Tick each box (`- [x]`) when done, then commit.
 
 ## Phase 0: Setup (Day 1)
-- [ ] Check the name "Landed" is free on GitHub, Hugging Face and Google Scholar (rename if needed)
-- [ ] Create GitHub repo and upload these files
-- [ ] Write first daily log
+- [x] Check the name "Landed" is free on GitHub, Hugging Face and Google Scholar (rename if needed)
+- [x] Create GitHub repo and upload these files
+- [x] Write first daily log
 - [ ] Choose 3–4 models to test
 - [ ] Write the first 10 English questions with official sources
 
